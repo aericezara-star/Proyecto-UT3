@@ -1,0 +1,14 @@
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\bin\Debug\net10.0\PROYECTO UT3.exe
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\bin\Debug\net10.0\PROYECTO UT3.deps.json
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\bin\Debug\net10.0\PROYECTO UT3.runtimeconfig.json
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\bin\Debug\net10.0\PROYECTO UT3.dll
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\bin\Debug\net10.0\PROYECTO UT3.pdb
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.AssemblyInfoInputs.cache
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.AssemblyInfo.cs
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.dll
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\refint\PROYECTO UT3.dll
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.pdb
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\PROYECTO UT3.genruntimeconfig.cache
+C:\Users\Usuario\Desktop\Alvaro\ESTUDIOS\PROGRAMACION\PROYECTO UT3\obj\Debug\net10.0\ref\PROYECTO UT3.dll
